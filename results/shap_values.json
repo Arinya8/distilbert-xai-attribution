@@ -1,0 +1,43 @@
+{
+  "texts": [
+    "The movie was absolutely wonderful and engaging.",
+    "The film was dull, boring, and poorly executed."
+  ],
+  "values_shape": [
+    2,
+    1,
+    2
+  ],
+  "shap_values": [
+    [
+      [
+        -0.4734033935237676,
+        0.4734033513814211
+      ]
+    ],
+    [
+      [
+        0.5231074595358223,
+        -0.5231074814219028
+      ]
+    ]
+  ],
+  "base_values": [
+    [
+      0.4746778702829033,
+      0.5253221224993467
+    ],
+    [
+      0.4746778702829033,
+      0.5253221224993467
+    ]
+  ],
+  "data": [
+    [
+      "The movie was absolutely wonderful and engaging."
+    ],
+    [
+      "The film was dull, boring, and poorly executed."
+    ]
+  ]
+}

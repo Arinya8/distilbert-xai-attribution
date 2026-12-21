@@ -1,0 +1,89 @@
+{
+  "distilbert_sst2.zip": {
+    "bytes": 247198058,
+    "sha256": "8202c51e2be4d908619fbbd60e3c5be8f45a14be8b4d5175cf471fc77fe988b1"
+  },
+  "xai_outputs.zip": {
+    "bytes": 55138,
+    "sha256": "049b355362f8ee0bcc8872f62436fd90af06aa3f86b260b582771e591d0fbdaa"
+  },
+  "xai_outputs/status.json": {
+    "bytes": 365,
+    "sha256": "39fce8ea85b77281caa2b489f8e47edca7feeb478f97386c61e1891efcb38cf2"
+  },
+  "xai_outputs/metrics/attention_rollout_scores.json": {
+    "bytes": 520,
+    "sha256": "2cfca398550f656fe198b086f0586a2d6654ded6f55605d22e082d342fca4562"
+  },
+  "xai_outputs/metrics/ig_attributions.json": {
+    "bytes": 2053,
+    "sha256": "f5da5b36af6c6ad36abbda9838ced70b6c5c4355b583a6093ed7607234096258"
+  },
+  "xai_outputs/metrics/shap_values.json": {
+    "bytes": 674,
+    "sha256": "4e80a2a205cba1df5c5354e0e20d59dad8158cd4302694dd7704c1f47941d774"
+  },
+  "xai_outputs/metrics/train_metrics.json": {
+    "bytes": 1323,
+    "sha256": "9b4ce67cf4e06b3859005a93b7f141c88a4c89b4f4de2bfda1e276ac96dcca33"
+  },
+  "xai_outputs/plots/attention_rollout.png": {
+    "bytes": 31359,
+    "sha256": "92ffdc0a44531827eac8e7f7000caa227b2dcefe8b7efe8954e7d7f34b5c7e8c"
+  },
+  "xai_outputs/plots/ig_example.png": {
+    "bytes": 30661,
+    "sha256": "6234e3d96f07decda2bbd15b761be98cef2a1cd4d921f0658d7e3528eb334fc8"
+  },
+  "xai_outputs/plots/shap_example.html": {
+    "bytes": 28318,
+    "sha256": "93c2c766abd65e3a787969a33ab56f972dda1b72112adff4b32710248a59e459"
+  },
+  "xai_outputs/logs/env.json": {
+    "bytes": 165,
+    "sha256": "0cd42cb0e8b2f431cbf93c177dfbac36fbff87d7c1a3f380e6be3257de592dad"
+  },
+  "xai_outputs/logs/http.log": {
+    "bytes": 556,
+    "sha256": "6848eae0bcbf1a8faff7465984ae90f2280bb51f8c59df9c98353acfdc024ee6"
+  },
+  "xai_outputs/logs/proxy_url.txt": {
+    "bytes": 73,
+    "sha256": "6ac9541d41bddbb9087ef58f0c5156122126cbc23262bffa712c19636f61c0cc"
+  },
+  "xai_outputs/logs/run.log": {
+    "bytes": 2390,
+    "sha256": "1b8ff30e49cf853f2d0b137913cda750258bbfc51009fd166e97e3b32b3c0e72"
+  },
+  "distilbert_sst2/config.json": {
+    "bytes": 664,
+    "sha256": "f3492aa4fd3e4a27af7e852eeddd24b8a3b304afd8ab3019d06a1785f9fd9abd"
+  },
+  "distilbert_sst2/model.safetensors": {
+    "bytes": 267832560,
+    "sha256": "55fa4477cf39f7cd0a2ce1133aa62f8292f99aaf9f6fe1884e691909691a7d67"
+  },
+  "distilbert_sst2/tokenizer.json": {
+    "bytes": 711661,
+    "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+  },
+  "distilbert_sst2/tokenizer_config.json": {
+    "bytes": 357,
+    "sha256": "e731cd915bceb73664cccc7245eca2d99bae2ba1ed539f07fce6fba9fe450968"
+  },
+  "_status": {
+    "stage": "shap:done",
+    "ts": "2026-12-21T12:37:15",
+    "summary": {
+      "The movie was absolutely wonderful and engaging.": {
+        "positive_class_total": 0.473403,
+        "negative_class_total": -0.473403
+      },
+      "The film was dull, boring, and poorly executed.": {
+        "positive_class_total": -0.523107,
+        "negative_class_total": 0.523107
+      }
+    }
+  },
+  "_finished_at": "2026-12-21T12:37:43"
+}

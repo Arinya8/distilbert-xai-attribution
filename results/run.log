@@ -1,0 +1,32 @@
+[12:11:57] torch 2.14.1+cu130 | cuda True | gpu Tesla T4
+[12:11:57] installing dependencies
+[12:12:13] env {"torch": "2.14.1+cu130", "transformers": "5.24.1", "datasets": "5.0.1", "shap": "0.54.1", "captum": "0.9.0", "gpu": "Tesla T4", "python": "3.13.18"}
+[12:12:14] repo cloned: untouched /content/repo_orig, working copy /content/repo_work
+[12:12:48] DatasetDict({
+    train: Dataset({
+        features: ['sentence', 'label', 'idx'],
+        num_rows: 67349
+    })
+    validation: Dataset({
+        features: ['sentence', 'label', 'idx'],
+        num_rows: 872
+    })
+    test: Dataset({
+        features: ['sentence', 'label', 'idx'],
+        num_rows: 1821
+    })
+})
+[12:37:12] training finished in 23.9 min; final eval {'eval_loss': 0.29386842250823975, 'eval_accuracy': 0.908256880733945}
+[12:37:14] model + tokenizer saved to /content/distilbert_sst2
+[12:37:14] IG: model loaded from /content/distilbert_sst2
+[12:37:14] IG: model probabilities {"positive sentence": [0.0013000000035390258, 0.9987000226974487], "negative sentence": [0.9977999925613403, 0.002199999988079071]}
+[12:37:14] IG top tokens (positive sentence): [{"token": "wonderful", "score": 1.258168}, {"token": "absolutely", "score": 0.642743}, {"token": "and", "score": 0.63893}, {"token": "engaging", "score": 0.635024}, {"token": ".", "score": 0.24164}]
+[12:37:14] IG top tokens (negative sentence): [{"token": "executed", "score": -0.032804}, {"token": ",", "score": -0.069368}, {"token": "[CLS]", "score": -0.072604}, {"token": "the", "score": -0.093135}, {"token": "film", "score": -0.104505}]
+[12:37:14] IG convergence delta: [0.12165188789367676, 0.011639118194580078]
+[12:37:15] Attention Rollout: model loaded with attentions enabled
+[12:37:15] Attention Rollout top tokens: [["[CLS]", 0.35344821214675903], ["[SEP]", 0.30087897181510925], [".", 0.09307852387428284], ["the", 0.0494445376098156], ["and", 0.0404825434088707]]
+[12:37:15] SHAP: model loaded
+[12:37:15] SHAP: KernelExplainer built
+[12:37:15] SHAP: values computed
+[12:37:15] SHAP: bar plot failed: TypeError('only 0-dimensional arrays can be converted to Python scalars')
+[12:37:15] SHAP summary: {"The movie was absolutely wonderful and engaging.": {"positive_class_total": 0.473403, "negative_class_total": -0.473403}, "The film was dull, boring, and poorly executed.": {"positive_class_total": -0.523107, "negative_class_total": 0.523107}}

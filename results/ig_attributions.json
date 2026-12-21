@@ -1,0 +1,118 @@
+{
+  "target": 1,
+  "target_label": "positive",
+  "convergence_delta": [
+    0.12165188789367676,
+    0.011639118194580078
+  ],
+  "attributions": {
+    "The movie was absolutely wonderful and engaging.": [
+      {
+        "token": "[CLS]",
+        "score": 0.173685
+      },
+      {
+        "token": "the",
+        "score": 0.072603
+      },
+      {
+        "token": "movie",
+        "score": 0.121609
+      },
+      {
+        "token": "was",
+        "score": -0.02604
+      },
+      {
+        "token": "absolutely",
+        "score": 0.642743
+      },
+      {
+        "token": "wonderful",
+        "score": 1.258168
+      },
+      {
+        "token": "and",
+        "score": 0.63893
+      },
+      {
+        "token": "engaging",
+        "score": 0.635024
+      },
+      {
+        "token": ".",
+        "score": 0.24164
+      },
+      {
+        "token": "[SEP]",
+        "score": -0.16619
+      },
+      {
+        "token": "[PAD]",
+        "score": 0.0
+      },
+      {
+        "token": "[PAD]",
+        "score": 0.0
+      },
+      {
+        "token": "[PAD]",
+        "score": 0.0
+      }
+    ],
+    "The film was dull, boring, and poorly executed.": [
+      {
+        "token": "[CLS]",
+        "score": -0.072604
+      },
+      {
+        "token": "the",
+        "score": -0.093135
+      },
+      {
+        "token": "film",
+        "score": -0.104505
+      },
+      {
+        "token": "was",
+        "score": -0.194597
+      },
+      {
+        "token": "dull",
+        "score": -0.253387
+      },
+      {
+        "token": ",",
+        "score": -0.108134
+      },
+      {
+        "token": "boring",
+        "score": -0.127984
+      },
+      {
+        "token": ",",
+        "score": -0.069368
+      },
+      {
+        "token": "and",
+        "score": -0.22429
+      },
+      {
+        "token": "poorly",
+        "score": -0.39891
+      },
+      {
+        "token": "executed",
+        "score": -0.032804
+      },
+      {
+        "token": ".",
+        "score": -0.163274
+      },
+      {
+        "token": "[SEP]",
+        "score": -0.844992
+      }
+    ]
+  }
+}
