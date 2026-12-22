@@ -1,0 +1,9 @@
+This repository reproduces and extends work by Venkata Abhinandan Kancharla:
+
+  Applied Explainability for Large Language Models: A Comparative Study
+  arXiv:2604.15371 · DOI 10.5281/zenodo.19096514
+  https://github.com/abhinandan6123/Applied_XAI_for_LLMs  (MIT)
+
+The training and explainer code in notebooks/ is derived from that repository.
+The fixes documented in notebook 01, the token-level Kernel SHAP in notebook 04,
+the head-to-head comparison, and the Dash app in app/ are new work.
